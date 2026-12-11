@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VerScore &mdash; Sports Score Keeper</title>
+<meta name="description" content="Keep score by each sport's published rules, on your iPhone or iPad or from your Apple Watch. Serve, ends, deuce, sets and match point. No account, ads or subscription.">
+<meta property="og:title" content="VerScore — Sports Score Keeper">
+<meta property="og:description" content="Serve, ends and sets follow the rules of each sport. Tap points on the phone or from your watch.">
+<meta property="og:image" content="https://aivisibityrights.github.io/store/img/verscore-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aivisibityrights.github.io/store/verscore.html">
+<link rel="icon" href="img/verscore-icon.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--paper:#F6F3EC;--surface:#fff;--ink:#1A1D1A;--muted:#5C625C;--line:#DDD6C6;--red:#C42E14;--blue:#0F4C9C;--green:#1A5E3A;--green-bg:#E3F0E7;--amber:#8C5200;--amber-bg:#FFF3D6}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans','Noto Sans Thai',sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+a{color:var(--blue)}
+.container{max-width:880px;margin:0 auto;padding:20px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center;padding:36px 0 20px}
+.hero>*{min-width:0}
+.hero h1{font-size:40px;line-height:1.15;letter-spacing:-.01em;margin-bottom:12px}
+.hero .lead{font-size:18px;color:var(--muted);margin-bottom:22px}
+.hero .icon{width:100%;max-width:300px;height:auto;margin:0 auto;display:block;border-radius:22%}
+img{max-width:100%}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#111;color:#fff;padding:11px 18px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none}
+.tag{display:inline-block;background:var(--amber-bg);color:var(--amber);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;margin-top:16px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0}
+.pillar{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.pillar .k{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+.k.red{background:#FBE5E0;color:var(--red)}.k.blue{background:#E1EAF6;color:var(--blue)}.k.green{background:var(--green-bg);color:var(--green)}
+.pillar h3{font-size:18px;margin-bottom:6px}
+.pillar p{font-size:14px;color:var(--muted)}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:8px 0 8px;scroll-snap-type:x mandatory}
+.shots img{height:420px;max-width:none;border-radius:18px;border:1px solid #1a1a17;scroll-snap-align:start}
+@media(max-width:600px){.shots img{height:360px}}
+.section{margin:44px 0}
+.section h2{font-size:28px;margin-bottom:6px}
+.section .sub{color:var(--muted);margin-bottom:22px}
+.feature{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;margin-bottom:16px}
+.feature h3{font-size:22px;margin-bottom:10px}
+.feature ul{padding-left:18px;color:var(--muted);font-size:15px}
+.feature li{margin-bottom:6px}
+.privacy{background:var(--green-bg);border-radius:20px;padding:26px}
+.privacy h2{color:var(--green)}
+.privacy ul{padding-left:18px;font-size:15px}
+.disclaimer{background:var(--amber-bg);color:var(--amber);border-radius:14px;padding:16px 18px;font-size:14px;margin-top:24px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);font-size:14px;margin-top:8px}
+.footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
+.footer a{margin:0 8px}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.hero h1{font-size:32px}.pillars{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+  <nav class="nav">
+    <a class="brand" href="verscore.html"><img src="img/verscore-icon.png" alt="">VerScore</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Keep score the way the rules count it.</h1>
+      <p class="lead">VerScore follows who serves, from which side, when to change ends, deuce, sets and match point, so the players can play and the person waiting can keep score. Tap points on your iPhone or iPad, or from your Apple Watch.</p>
+      <a class="badge" href="https://apps.apple.com/app/id6844998314">App Store</a>
+      <br><span class="tag">Pay once. No account, ads or subscription.</span>
+    </div>
+    <img class="icon" src="img/verscore-icon.png" alt="The VerScore icon: a flip scoreboard showing 2 and 1">
+  </section>
+
+  <div class="shots" dir="ltr"><img src="img/verscore-badminton.jpg" alt="Badminton: the score, the game count and who serves from which court" loading="lazy" width="194" height="420"><img src="img/verscore-tennis.jpg" alt="Tennis: advantage, games and sets" loading="lazy" width="194" height="420"><img src="img/verscore-football.jpg" alt="Football: the score with the match clock running" loading="lazy" width="194" height="420"><img src="img/verscore-basketball.jpg" alt="Basketball: plus one, two or three for each team" loading="lazy" width="194" height="420"><img src="img/verscore-golf.jpg" alt="Golf: strokes for each player on each hole, against par" loading="lazy" width="194" height="420"><img src="img/verscore-snooker-calculator.jpg" alt="Snooker table calculator: the points the player at the table can still score" loading="lazy" width="194" height="420"></div>
+
+  <div class="pillars">
+    <div class="pillar"><span class="k red">Rules</span><h3>Counts like the rulebook</h3><p>Serve, ends, deuce, tiebreaks and sets follow the rule set you pick. Each one links to the sport's published rules.</p></div>
+    <div class="pillar"><span class="k blue">Wrist</span><h3>Press from your watch</h3><p>With a paired Apple Watch, press points from your wrist while the match is open on the phone. The phone keeps the score.</p></div>
+    <div class="pillar"><span class="k green">Fix</span><h3>Slips are easy to fix</h3><p>Plus and minus for both sides in every sport, and Undo and Redo through every press.</p></div>
+  </div>
+
+  <section class="section">
+    <h2>Sports in one app</h2>
+    <p class="sub">Pick a sport, pick a rule set, and start.</p>
+
+    <div class="feature">
+      <h3>Racket, paddle and net</h3>
+      <ul>
+        <li>Badminton, table tennis, tennis, padel, pickleball and squash</li>
+        <li>Volleyball, beach volleyball and sepak takraw</li>
+        <li>Who serves next, from which side, and when to change ends</li>
+        <li>House rules, such as one-set matches, are marked as not in the official rules</li>
+      </ul>
+    </div>
+
+    <div class="feature">
+      <h3>With a match clock</h3>
+      <ul>
+        <li>Football, futsal and basketball with a running match clock</li>
+        <li>Close the app during a match and open it again: the match continues, and you can set the time from the menu</li>
+      </ul>
+    </div>
+
+    <div class="feature">
+      <h3>Snooker and golf</h3>
+      <ul>
+        <li>Snooker, with a table calculator that shows whether a player can still catch up</li>
+        <li>Golf stroke play, gross or net with handicaps, with your own course card</li>
+      </ul>
+    </div>
+
+    <div class="feature">
+      <h3>Names, colors and play again</h3>
+      <ul>
+        <li>Names are optional. Pick a name you used before or add a new one</li>
+        <li>Choose a color for each side</li>
+        <li>Play again brings back the names, colors and starting choices of the last match for you to check</li>
+        <li>A match in progress stays on this device, and recent results stay on the home screen</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section privacy">
+    <h2>Private by design</h2>
+    <ul>
+      <li>No account, server, ads, tracking or analytics</li>
+      <li>Names and scores stay on your device</li>
+      <li>During a match, the score goes to your own paired watch through the system's watch connection</li>
+      <li>Light and dark appearance and a choice of languages</li>
+    </ul>
+    <div class="disclaimer">VerScore counts by the published rules listed in Rule sources. It is not affiliated with or endorsed by any sports federation. The decisions of referees and organisers take precedence.</div>
+  </section>
+
+  <section class="section faq">
+    <h2>Questions</h2>
+    <details><summary>Do I need an Apple Watch?</summary><p>No. The phone or iPad keeps score on its own. A paired Apple Watch is a remote for the phone: it shows the score and lets you press points while the match is open on the phone.</p></details>
+    <details><summary>Where are my names and scores?</summary><p>On your device only. There is no account and no server of ours.</p></details>
+    <details><summary>Is there a subscription?</summary><p>No. Pay once. No in-app purchases and no ads.</p></details>
+    <details><summary>I pressed the wrong side. How do I fix it?</summary><p>Tap minus on that side to remove its last point in the current game, or tap Undo to step back through every press.</p></details>
+  </section>
+
+  <footer class="footer">
+    &copy; 2026 AI Visibility Rights ·
+    <a href="verscore-privacy.html">Privacy policy</a> ·
+    <a href="support.html">Support</a>
+  </footer>
+</div>
+</body>
+</html>
