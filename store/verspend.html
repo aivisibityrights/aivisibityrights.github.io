@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VerSpend Expense Notebook | Receipts, groups and income</title>
+<meta name="description" content="Capture expenses and refunds in a personal notebook. See monthly totals, separate projects, and follow each amount back to your notes and receipt photos.">
+<meta name="theme-color" content="#f6f3eb">
+<link rel="canonical" href="https://aivisibityrights.github.io/store/verspend.html">
+<link rel="icon" href="./verspend.webp">
+<style>
+:root{color-scheme:light;--ink:#142f28;--muted:#445f54;--cover:#19483b;--gold:#f9cf7d;--paper:#f6f3eb;--line:#dcdace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+nav,section,footer{max-width:1120px;margin:auto;padding-inline:clamp(20px,6vw,70px)}
+nav,footer,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem}
+nav{padding-block:24px}
+.brand{display:flex;align-items:center;gap:12px;font:700 25px Georgia,serif}
+img{border-radius:13px;box-shadow:0 3px 8px #2d433628}
+select{height:46px;border:1px solid #87968d;background:transparent;color:inherit;border-radius:12px;padding:0 12px;max-width:100%;font:inherit}
+h1,h2{font-family:Georgia,serif;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.35rem,4.5vw,4.6rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.55rem,3vw,2.3rem)}
+:lang(th),:lang(ar),:lang(hi){letter-spacing:normal;line-height:1.48}
+p{margin:1em 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(24px,6vw,90px)}
+.hero{align-items:center;padding-block:clamp(24px,6vw,74px)}
+.hero p{font-size:1.15rem}
+details{background:var(--cover);color:#fff4d9;position:relative;isolation:isolate;border-radius:5px 22px 22px 5px;padding:clamp(20px,4vw,40px);border-inline-start:9px solid #153d31;box-shadow:0 4px #e1d8c8,0 6px #fcf7df,0 9px #234334,0 20px 32px #153d311f}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+small{color:var(--gold);font-size:1rem;font-weight:bold}
+strong{font:700 clamp(2.75rem,4.7vw,4.1rem) Georgia,serif;display:block;margin:10px 0 22px}
+.row{font-variant-numeric:tabular-nums;padding:12px 0;border-top:1px solid #ffffff50}
+summary .row{padding-bottom:0}
+.caret{color:var(--gold);font-size:1.6rem}
+details[open] .caret{transform:rotate(180deg)}
+.items{margin-top:14px}
+.features{padding-block:40px;border-block:1px solid var(--line)}
+ol,ul{padding-inline-start:1.35em;margin-bottom:0}
+li{padding-inline-start:6px;margin-block:16px}
+li::marker{color:#906221;font-weight:bold}
+footer{padding-block:32px;font-size:.95rem;color:var(--muted)}
+a{color:var(--ink);text-underline-offset:4px;display:inline-block;padding-block:12px}
+#support{padding-block:32px;margin-top:32px;border-block:1px solid var(--line);overflow-wrap:anywhere}
+#support>div{max-width:760px}
+#support a{max-width:100%}
+dt{font-weight:700;margin-top:1.3em}
+dd{margin:4px 0 0;color:var(--muted)}
+@media(max-width:730px){.grid{grid-template-columns:1fr}.features{gap:18px}nav{padding-block:18px}.brand{font-size:21px}select{max-width:44vw;font-size:16px}h1{font-size:2.25rem}}
+</style>
+</head><body>
+<nav><div class="brand"><img width="50" height="50" src="./verspend.webp" alt="">VerSpend</div>
+<a id="support-link" href="#support">Support</a>
+<select id="language" aria-label="Language"><option value="en" lang="en" data-label="Language">English</option><option value="ar" lang="ar" data-label="اللغة">العربية</option><option value="zh" lang="zh" data-label="语言">简体中文</option><option value="fr" lang="fr" data-label="Langue">Français</option><option value="de" lang="de" data-label="Sprache">Deutsch</option><option value="hi" lang="hi" data-label="भाषा">हिन्दी</option><option value="id" lang="id" data-label="Bahasa">Bahasa Indonesia</option><option value="it" lang="it" data-label="Lingua">Italiano</option><option value="ja" lang="ja" data-label="言語">日本語</option><option value="ko" lang="ko" data-label="언어">한국어</option><option value="pt-BR" lang="pt-BR" data-label="Idioma">Português (Brasil)</option><option value="ru" lang="ru" data-label="Язык">Русский</option><option value="es" lang="es" data-label="Idioma">Español</option><option value="th" lang="th" data-label="ภาษา">ไทย</option></select></nav>
+<main lang="en" dir="ltr">
+<section class="grid hero">
+<div><h1>Receipts, groups and income</h1><p>How much did the trip cost after that refund? Tap the total to see each entry, then open the receipt you saved with it.</p><p>Keep everyday expenses separate from a trip or a home project. Follow a total back to the notes and receipts that explain it.</p></div>
+<details>
+<summary><small>Net spending · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">See entries<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Room <b dir="ltr">1,450.00</b></div>
+<div class="row">Refund <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>In your notebook</h2><ol><li>Enter an amount and choose a category. Add a note or a photo whenever you need it.</li><li>Record income and refunds. A refund reduces the spending shown for its group.</li><li>Compare months in a chart or a table. Tap a figure to see the entries included.</li></ol></div>
+<div><h2>Why VerSpend?</h2><ul><li>Write offline without a VerSpend account.</li><li>See each project phase separately, with monthly and all-time totals.</li><li>Keep an encrypted backup with a password you choose.</li><li>Start free within the group and entry limits. A one-time purchase adds unlimited entries and groups, multiple currencies and repeating drafts.</li></ul></div>
+</section>
+<section><p>Totals reflect what you record. Check the details before saving.</p></section></main>
+<main lang="ar" dir="rtl" hidden>
+<section class="grid hero">
+<div><h1>الإيصالات والدخل حسب المجموعة</h1><p>كم أنفقت على الرحلة بعد استرداد جزء من المبلغ؟ اضغط على المجموع لمراجعة القيود وصور الإيصالات.</p><p>افصل مصروفاتك اليومية عن تكاليف الرحلة أو ترميم المنزل. ارجع من المجموع إلى الملاحظات والإيصالات التي تفسره.</p></div>
+<details>
+<summary><small>صافي المصروفات · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">عرض القيود<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">الإقامة <b dir="ltr">1,450.00</b></div>
+<div class="row">مبلغ مسترد <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>في دفترك</h2><ol><li>أدخل المبلغ واختر الفئة وأضف ملاحظة أو صورة عند الحاجة.</li><li>سجّل الدخل والمبالغ المستردة ليظهر صافي مصروفات كل مجموعة.</li><li>قارن الأشهر في رسم بياني أو جدول واضغط على المجموع لعرض تفاصيله.</li></ol></div>
+<div><h2>لماذا VerSpend؟</h2><ul><li>دوّن دون اتصال ودون إنشاء حساب.</li><li>راجع مراحل المشروع ومجموع الشهر والمجموع الكلي.</li><li>احفظ نسخة احتياطية مشفرة بكلمة مرور تختارها.</li><li>ابدأ مجانًا ضمن حدود المجموعات والقيود. تتيح عملية شراء واحدة قيودًا ومجموعات بلا حدود وعملات متعددة ومسودات متكررة.</li></ul></div>
+</section>
+<section><p>تعتمد المجاميع على ما تسجّله. راجع التفاصيل قبل الحفظ.</p></section></main>
+<main lang="zh" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>按组查看账目和收据</h1><p>这趟旅行扣除退款后花了多少？轻点合计，逐笔核对开销和当时保存的收据照片。</p><p>把日常开销、旅行花费和装修费用分开记。点开合计，就能找到对应的备注和收据。</p></div>
+<details>
+<summary><small>净支出 · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">查看明细<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">住宿 <b dir="ltr">1,450.00</b></div>
+<div class="row">退款 <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>在记事本中</h2><ol><li>输入金额并选择类别，随时补充备注或照片。</li><li>记录收入和退款。退款会从对应组的支出中扣除。</li><li>用图表或表格比较各月数据，轻点数字查看明细。</li></ol></div>
+<div><h2>为什么选择 VerSpend？</h2><ul><li>无需注册即可离线记录。</li><li>分阶段查看项目，区分当月合计与累计金额。</li><li>用自己设置的密码创建加密备份。</li><li>免费版的分组和记录数量有限。一次购买即可解除数量限制，并使用多币种和周期性草稿。</li></ul></div>
+</section>
+<section><p>合计根据您输入的内容计算。保存前请核对明细。</p></section></main>
+<main lang="fr" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>Dépenses, revenus et reçus</h1><p>Combien a coûté le voyage après le remboursement ? Touchez le total pour retrouver les dépenses et les photos des reçus.</p><p>Séparez vos achats du quotidien des frais de voyage ou des travaux. Retrouvez les notes et les reçus à partir du total.</p></div>
+<details>
+<summary><small>Dépenses nettes · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">Voir le détail<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Hébergement <b dir="ltr">1,450.00</b></div>
+<div class="row">Remboursement <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>Dans votre carnet</h2><ol><li>Saisissez un montant, choisissez une catégorie et ajoutez une note ou une photo si besoin.</li><li>Notez les revenus et les remboursements. Ces derniers réduisent les dépenses du groupe.</li><li>Comparez les mois dans un graphique ou un tableau. Touchez un montant pour en voir le détail.</li></ol></div>
+<div><h2>Pourquoi VerSpend ?</h2><ul><li>Écrivez hors ligne sans créer de compte.</li><li>Consultez chaque étape du projet, le total du mois et le cumul.</li><li>Créez une sauvegarde chiffrée avec votre mot de passe.</li><li>La version gratuite limite les groupes et les écritures. Un achat unique lève ces limites et ajoute les devises multiples et les brouillons récurrents.</li></ul></div>
+</section>
+<section><p>Les totaux dépendent de vos saisies. Vérifiez les détails avant de les enregistrer.</p></section></main>
+<main lang="de" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>Ausgaben, Einnahmen und Belege</h1><p>Was hat die Reise nach der Erstattung gekostet? Tippen Sie auf die Summe und sehen Sie sich die einzelnen Ausgaben und Belegfotos an.</p><p>Trennen Sie Alltagsausgaben von Reisekosten oder der Renovierung. Über die Summe finden Sie die passenden Belege und Notizen.</p></div>
+<details>
+<summary><small>Nettoausgaben · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">Einträge anzeigen<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Unterkunft <b dir="ltr">1,450.00</b></div>
+<div class="row">Erstattung <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>In Ihrem Notizbuch</h2><ol><li>Geben Sie den Betrag ein und wählen Sie eine Kategorie. Ergänzen Sie bei Bedarf eine Notiz oder ein Foto.</li><li>Erfassen Sie Einnahmen und Erstattungen. Erstattungen senken die Ausgaben der Gruppe.</li><li>Vergleichen Sie Monate als Diagramm oder Tabelle und tippen Sie für Details auf einen Betrag.</li></ol></div>
+<div><h2>Warum VerSpend?</h2><ul><li>Schreiben Sie offline ohne Anmeldung.</li><li>Sehen Sie sich Projektphasen, Monatssummen und Gesamtsummen getrennt an.</li><li>Erstellen Sie eine verschlüsselte Sicherung mit eigenem Passwort.</li><li>Gruppen und Einträge sind in der kostenlosen Version begrenzt. Ein Einmalkauf hebt die Grenzen auf und ergänzt mehrere Währungen und wiederkehrende Entwürfe.</li></ul></div>
+</section>
+<section><p>Die Summen beruhen auf Ihren Einträgen. Prüfen Sie die Angaben vor dem Speichern.</p></section></main>
+<main lang="hi" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>आय और रसीदें एक जगह</h1><p>धन वापसी के बाद यात्रा में कितना खर्च हुआ? कुल राशि पर टैप करके हर खर्च और उसकी रसीद की तस्वीर देखें।</p><p>रोज़मर्रा के खर्च को यात्रा या घर की मरम्मत के खर्च से अलग रखें। कुल राशि से जुड़ी रसीदें और नोट आसानी से खोजें।</p></div>
+<details>
+<summary><small>शुद्ध खर्च · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">ब्यौरा देखें<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">कमरा <b dir="ltr">1,450.00</b></div>
+<div class="row">धन वापसी <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>अपनी नोटबुक में</h2><ol><li>राशि लिखें और श्रेणी चुनें। ज़रूरत हो तो नोट या तस्वीर जोड़ें।</li><li>आय और धन वापसी दर्ज करें। धन वापसी की राशि उस समूह के खर्च से घट जाती है।</li><li>चार्ट या तालिका में महीनों की तुलना करें। ब्यौरे के लिए राशि पर टैप करें।</li></ol></div>
+<div><h2>VerSpend क्यों चुनें?</h2><ul><li>बिना खाता बनाए ऑफ़लाइन लिखें।</li><li>हर चरण, महीने और पूरी परियोजना का कुल खर्च अलग देखें।</li><li>अपने पासवर्ड से एन्क्रिप्ट किया हुआ बैकअप बनाएँ।</li><li>मुफ़्त संस्करण में समूहों और प्रविष्टियों की सीमा है। एक बार खरीदने पर ये सीमाएँ हटती हैं और कई मुद्राओं व नियमित मसौदों की सुविधा मिलती है।</li></ul></div>
+</section>
+<section><p>कुल राशि आपकी प्रविष्टियों पर आधारित है। सहेजने से पहले ब्यौरा जाँचें।</p></section></main>
+<main lang="id" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>Catatan biaya dan pemasukan</h1><p>Berapa biaya perjalanan setelah pengembalian dana? Ketuk total untuk meninjau setiap pengeluaran dan foto struknya.</p><p>Pisahkan belanja harian dari biaya perjalanan atau renovasi rumah. Buka total untuk menemukan catatan dan struk yang terkait.</p></div>
+<details>
+<summary><small>Pengeluaran bersih · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">Lihat catatan<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Penginapan <b dir="ltr">1,450.00</b></div>
+<div class="row">Pengembalian dana <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>Di buku catatan Anda</h2><ol><li>Masukkan jumlah dan pilih kategori. Tambahkan catatan atau foto bila perlu.</li><li>Catat pemasukan dan pengembalian dana. Dana yang kembali mengurangi pengeluaran grup.</li><li>Bandingkan bulan melalui grafik atau tabel. Ketuk angka untuk melihat rinciannya.</li></ol></div>
+<div><h2>Mengapa VerSpend?</h2><ul><li>Catat tanpa internet dan tanpa membuat akun.</li><li>Lihat setiap tahap proyek, total bulanan, dan total keseluruhan.</li><li>Buat cadangan terenkripsi dengan kata sandi pilihan Anda.</li><li>Versi gratis membatasi jumlah grup dan catatan. Pembelian satu kali menghapus batas tersebut serta menambahkan berbagai mata uang dan draf berulang.</li></ul></div>
+</section>
+<section><p>Total dihitung dari catatan Anda. Periksa rinciannya sebelum menyimpan.</p></section></main>
+<main lang="it" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>Spese, entrate e ricevute</h1><p>Quanto hai speso per il viaggio dopo il rimborso? Tocca il totale per ritrovare ogni voce e la foto della ricevuta.</p><p>Tieni separate le spese quotidiane da quelle dei viaggi o dei lavori in casa. Dal totale puoi risalire alle note e alle ricevute.</p></div>
+<details>
+<summary><small>Spesa netta · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">Vedi le voci<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Alloggio <b dir="ltr">1,450.00</b></div>
+<div class="row">Rimborso <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>Nel tuo registro</h2><ol><li>Inserisci un importo e scegli una categoria. Aggiungi una nota o una foto quando serve.</li><li>Registra le entrate e i rimborsi. Ogni rimborso riduce le spese del gruppo.</li><li>Confronta i mesi in un grafico o in una tabella. Tocca una cifra per vedere i dettagli.</li></ol></div>
+<div><h2>Perché VerSpend?</h2><ul><li>Scrivi offline senza creare un account.</li><li>Distingui le fasi dei progetti e i totali mensili da quelli complessivi.</li><li>Crea una copia di sicurezza cifrata con una password a tua scelta.</li><li>La versione gratuita limita gruppi e voci. Un acquisto unico rimuove i limiti e aggiunge più valute e bozze ricorrenti.</li></ul></div>
+</section>
+<section><p>I totali dipendono dalle voci inserite. Controlla i dati prima di salvarli.</p></section></main>
+<main lang="ja" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>収入とレシートをグループ別に整理</h1><p>返金後の旅行費はいくらですか？合計をタップすると、個々の支出と一緒に保存したレシートの写真を確認できます。</p><p>日々の買い物と旅行やリフォームにかかった費用を分けて記録。合計からメモやレシートをたどれます。</p></div>
+<details>
+<summary><small>実質支出 · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">明細を表示<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">宿泊費 <b dir="ltr">1,450.00</b></div>
+<div class="row">返金 <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>ノートの使い方</h2><ol><li>金額を入力してカテゴリーを選びます。必要に応じてメモや写真も追加できます。</li><li>収入や返金を記録すると、返金分は該当グループの支出から差し引かれます。</li><li>グラフや表で月ごとの金額を比較。数字をタップして明細を確認できます。</li></ol></div>
+<div><h2>VerSpend の特長</h2><ul><li>アカウント登録なしでオフラインで記録できます。</li><li>プロジェクトの段階ごとに、月の合計と累計を分けて確認できます。</li><li>自分で設定したパスワードでバックアップを暗号化できます。</li><li>無料版ではグループ数と記録件数に上限があります。一度の購入で上限がなくなり、複数通貨と定期的な下書きも使えます。</li></ul></div>
+</section>
+<section><p>合計は入力内容をもとに計算されます。保存前に内容をご確認ください。</p></section></main>
+<main lang="ko" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>그룹별 수입과 영수증 정리</h1><p>환불을 반영한 여행 경비가 궁금하세요? 합계를 누르면 지출 내역과 함께 저장한 영수증 사진을 볼 수 있습니다.</p><p>평소 생활비와 여행 경비, 집수리 비용을 나누어 기록하세요. 합계에서 메모와 영수증을 찾아볼 수 있습니다.</p></div>
+<details>
+<summary><small>순지출 · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">내역 보기<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">숙박비 <b dir="ltr">1,450.00</b></div>
+<div class="row">환불 <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>수첩 사용법</h2><ol><li>금액을 입력하고 분류를 선택하세요. 필요하면 메모나 사진을 추가하세요.</li><li>수입과 환불을 기록하세요. 환불 금액은 해당 그룹의 지출에서 빠집니다.</li><li>그래프나 표로 월별 금액을 비교하고 숫자를 눌러 내역을 보세요.</li></ol></div>
+<div><h2>VerSpend의 장점</h2><ul><li>계정을 만들지 않고 오프라인에서 기록할 수 있습니다.</li><li>프로젝트 단계별로 월 합계와 누계를 구분해서 볼 수 있습니다.</li><li>직접 정한 비밀번호로 백업을 암호화할 수 있습니다.</li><li>무료 버전은 그룹과 기록 수에 제한이 있습니다. 한 번 구입하면 제한이 사라지고 여러 통화와 반복 항목 초안을 사용할 수 있습니다.</li></ul></div>
+</section>
+<section><p>합계는 입력한 내역을 기준으로 계산됩니다. 저장 전에 확인하세요.</p></section></main>
+<main lang="pt-BR" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>Gastos, receitas e recibos</h1><p>Quanto custou a viagem depois do reembolso? Toque no total para conferir cada gasto e a foto do recibo.</p><p>Separe os gastos do dia a dia dos custos de uma viagem ou reforma. Abra o total para encontrar as anotações e os recibos.</p></div>
+<details>
+<summary><small>Gastos líquidos · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">Ver lançamentos<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Hospedagem <b dir="ltr">1,450.00</b></div>
+<div class="row">Reembolso <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>No seu caderno</h2><ol><li>Digite o valor e escolha a categoria. Adicione uma nota ou uma foto quando precisar.</li><li>Registre receitas e reembolsos. Cada reembolso reduz os gastos do grupo.</li><li>Compare os meses em um gráfico ou tabela. Toque em um valor para ver os detalhes.</li></ol></div>
+<div><h2>Por que usar o VerSpend?</h2><ul><li>Faça anotações offline sem criar uma conta.</li><li>Acompanhe as etapas do projeto, o total do mês e o acumulado.</li><li>Crie um backup criptografado com uma senha de sua escolha.</li><li>A versão gratuita limita grupos e lançamentos. Uma compra única remove os limites e libera várias moedas e rascunhos recorrentes.</li></ul></div>
+</section>
+<section><p>Os totais refletem seus lançamentos. Confira os dados antes de salvar.</p></section></main>
+<main lang="ru" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>Доходы и чеки по группам</h1><p>Сколько стоила поездка с учётом возврата? Нажмите на сумму, чтобы увидеть отдельные расходы и фотографии чеков.</p><p>Отделяйте повседневные покупки от расходов на поездку или ремонт. Откройте итог, чтобы найти заметки и чеки.</p></div>
+<details>
+<summary><small>Расходы с учётом возвратов · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">Посмотреть записи<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Проживание <b dir="ltr">1,450.00</b></div>
+<div class="row">Возврат <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>В вашей тетради</h2><ol><li>Введите сумму и выберите категорию. При желании добавьте заметку или фото.</li><li>Записывайте доходы и возвраты. Сумма возврата вычитается из расходов группы.</li><li>Сравнивайте месяцы на графике или в таблице. Нажмите на сумму для просмотра записей.</li></ol></div>
+<div><h2>Почему VerSpend?</h2><ul><li>Ведите записи без интернета и регистрации.</li><li>Просматривайте этапы проекта, месячные итоги и общую сумму отдельно.</li><li>Создавайте зашифрованную резервную копию со своим паролем.</li><li>В бесплатной версии число групп и записей ограничено. Разовая покупка снимает ограничения и открывает разные валюты и повторяющиеся черновики.</li></ul></div>
+</section>
+<section><p>Итоги зависят от введённых данных. Проверьте их перед сохранением.</p></section></main>
+<main lang="es" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>Gastos, ingresos y recibos</h1><p>¿Cuánto costó el viaje después del reembolso? Toque el total para consultar cada gasto y la foto del recibo.</p><p>Separe las compras diarias de los gastos de un viaje o una reforma. Abra el total para encontrar las notas y los recibos.</p></div>
+<details>
+<summary><small>Gastos netos · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">Ver entradas<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">Alojamiento <b dir="ltr">1,450.00</b></div>
+<div class="row">Reembolso <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>En su cuaderno</h2><ol><li>Introduzca el importe y elija una categoría. Añada una nota o una foto cuando lo necesite.</li><li>Registre ingresos y reembolsos. Cada reembolso reduce los gastos del grupo.</li><li>Compare meses en un gráfico o una tabla y toque un importe para ver su desglose.</li></ol></div>
+<div><h2>¿Por qué VerSpend?</h2><ul><li>Escriba sin conexión y sin crear una cuenta.</li><li>Consulte las etapas del proyecto, los totales mensuales y el acumulado.</li><li>Cree una copia de seguridad cifrada con su propia contraseña.</li><li>La versión gratuita limita los grupos y las entradas. Una compra única elimina los límites y añade varias monedas y borradores periódicos.</li></ul></div>
+</section>
+<section><p>Los totales dependen de sus entradas. Revise los datos antes de guardarlos.</p></section></main>
+<main lang="th" dir="ltr" hidden>
+<section class="grid hero">
+<div><h1>แยกกลุ่ม ดูยอดและรูปบิล</h1><p>หลังหักเงินคืน ทริปนี้จ่ายไปเท่าไร แตะยอดรายจ่ายสุทธิเพื่อดูค่าใช้จ่าย เงินคืน และรูปบิลที่แนบไว้ในแต่ละรายการ</p><p>แยกค่าใช้จ่ายประจำวันออกจากค่าเที่ยวหรือค่าซ่อมบ้าน แตะยอดรวมแล้วเปิดดูบันทึกและรูปบิลที่เกี่ยวข้องได้ทันที</p></div>
+<details>
+<summary><small>รายจ่ายสุทธิ · THB</small><strong dir="ltr">1,250.00</strong>
+<span class="row">ดูรายการ<span class="caret" aria-hidden="true">⌄</span></span></summary>
+<div class="items"><div class="row">ค่าที่พัก <b dir="ltr">1,450.00</b></div>
+<div class="row">เงินคืน <b dir="ltr">−200.00</b></div></div>
+</details></section>
+<section class="grid features">
+<div><h2>จดในสมุด</h2><ol><li>ระบุจำนวนเงินและเลือกหมวด เพิ่มบันทึกหรือรูปบิลได้ภายหลัง</li><li>บันทึกรายรับและเงินคืน ยอดเงินคืนจะหักออกจากรายจ่ายของกลุ่มนั้น</li><li>เปรียบเทียบยอดแต่ละเดือนด้วยกราฟหรือตาราง แตะตัวเลขเพื่อดูที่มาของยอด</li></ol></div>
+<div><h2>ทำไมจึงเลือก VerSpend</h2><ul><li>จดได้แม้ไม่มีอินเทอร์เน็ต โดยไม่ต้องสมัครบัญชี</li><li>ดูแต่ละช่วงของโครงการ แยกยอดเดือนนี้ออกจากยอดสะสม</li><li>ตั้งรหัสผ่านเพื่อเข้ารหัสไฟล์สำรองของคุณ</li><li>เริ่มใช้ฟรีโดยจำกัดจำนวนกลุ่มและรายการ ซื้อฉบับเต็มครั้งเดียวเพื่อจดได้ไม่จำกัด รองรับหลายสกุลเงินและร่างรายการประจำ</li></ul></div>
+</section>
+<section><p>ยอดรวมคำนวณจากข้อมูลที่จด โปรดตรวจสอบรายละเอียดก่อนบันทึก</p></section></main>
+<section id="support">
+<div lang="en" dir="ltr">
+<h2>Support</h2>
+<p>Tell us your device model, app version and the steps that led to the problem. Leave out passwords, receipts and notebook files.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>How do I back up and restore my notebook?</dt>
+<dd>In More, choose Back up notebook. Set a password and save every .vspx part. To restore, choose Restore from a file, select all parts and check the counts. Save the current notebook first. Restoring replaces it.</dd>
+<dt>How do I move to a new phone?</dt>
+<dd>Copy every part to the new phone and enter the password there. Check your entries and photos before erasing the old phone. We cannot recover a forgotten password.</dd>
+<dt>How do I get the full version back?</dt>
+<dd>Use the same store and account. Open More → Full version → Restore purchases while online. Notebook backups do not include purchases.</dd>
+<dt>How do I open a helper file?</dt>
+<dd>Go to More → Helpers → Open invitation or entries. Review the sender and contents. Invitations (.vspi) and entries (.vsph) are unencrypted. Share them only with people you trust.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=en">Privacy policy</a>
+</div>
+<div lang="ar" dir="rtl" hidden>
+<h2>الدعم</h2>
+<p>اذكر طراز جهازك وإصدار التطبيق والخطوات التي أدت إلى المشكلة. لا ترسل كلمات المرور أو الإيصالات أو ملفات الدفتر.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>كيف أنسخ دفتري احتياطيًا وأستعيده؟</dt>
+<dd>من «المزيد» اختر «نسخ احتياطي للدفتر». عيّن كلمة مرور واحفظ جميع أجزاء ‎.vspx‎. اختر «استرجاع من ملف» وحدد كل الأجزاء وراجع الأعداد. احفظ الدفتر الحالي أولًا لأن الاستعادة تحل محله.</dd>
+<dt>كيف أنقل دفتري إلى هاتف جديد؟</dt>
+<dd>انسخ جميع الأجزاء إلى الهاتف الجديد وأدخل كلمة المرور عليه. تحقّق من القيود والصور قبل مسح الهاتف القديم. لا يمكننا استعادة كلمة مرور منسية.</dd>
+<dt>كيف أستعيد النسخة الكاملة؟</dt>
+<dd>اتصل بالإنترنت واستخدم المتجر والحساب نفسيهما. من «المزيد» اختر «النسخة الكاملة» ثم «استعادة المشتريات». لا تشمل نسخة الدفتر الاحتياطية المشتريات.</dd>
+<dt>كيف أفتح ملفًا من مساعد؟</dt>
+<dd>من «المزيد» اختر «المساعدون» ثم «فتح دعوة أو قيود». تحقّق من المرسل والمحتوى. ملفات الدعوات ‎(.vspi)‎ والقيود ‎(.vsph)‎ غير مشفّرة. شاركها مع من تثق بهم فقط.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=ar">سياسة الخصوصية</a>
+</div>
+<div lang="zh" dir="ltr" hidden>
+<h2>帮助与支持</h2>
+<p>请说明设备型号、应用版本和出现问题前的操作步骤。请勿发送密码、收据或账本文件。</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>如何备份和恢复账本？</dt>
+<dd>在“更多”中选择“备份账本”，设置密码并保存所有 .vspx 分卷。恢复时选择“从文件恢复数据”，选中全部分卷并核对数量。恢复会替换当前账本，请先备份。</dd>
+<dt>如何换到新手机？</dt>
+<dd>将所有分卷复制到新手机，在新手机上输入密码。清除旧手机数据前，请核对记录和照片。密码遗失后无法找回。</dd>
+<dt>如何恢复完整版？</dt>
+<dd>联网并使用原来的商店和购买账号，依次选择“更多”→“完整版”→“恢复购买”。账本备份不含购买凭证。</dd>
+<dt>如何打开协作者发来的文件？</dt>
+<dd>选择“更多”→“协作者”→“打开邀请或记录”，核对发送者和内容。邀请文件 (.vspi) 和记录文件 (.vsph) 均未加密，请仅与可信的人分享。</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=zh">隐私政策</a>
+</div>
+<div lang="fr" dir="ltr" hidden>
+<h2>Assistance</h2>
+<p>Indiquez le modèle de votre appareil, la version de l’application et les étapes qui ont précédé le problème. N’envoyez ni mot de passe, ni reçu, ni fichier du carnet.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>Comment sauvegarder et restaurer mon carnet ?</dt>
+<dd>Dans Plus, choisissez Sauvegarder le carnet. Définissez un mot de passe et conservez toutes les parties .vspx. Pour restaurer, choisissez Restaurer depuis un fichier, sélectionnez toutes les parties et vérifiez les nombres affichés. Sauvegardez d’abord le carnet actuel, car il sera remplacé.</dd>
+<dt>Comment changer de téléphone ?</dt>
+<dd>Copiez toutes les parties sur le nouveau téléphone et saisissez le mot de passe. Vérifiez les écritures et les photos avant d’effacer l’ancien appareil. Nous ne pouvons pas récupérer un mot de passe oublié.</dd>
+<dt>Comment retrouver la version complète ?</dt>
+<dd>Connectez-vous à Internet et utilisez la même boutique et le même compte. Ouvrez Plus → Version complète → Restaurer les achats. La sauvegarde du carnet ne contient pas les achats.</dd>
+<dt>Comment ouvrir un fichier envoyé par un assistant ?</dt>
+<dd>Ouvrez Plus → Assistants → Ouvrir une invitation ou des écritures. Vérifiez l’expéditeur et le contenu. Les invitations (.vspi) et les écritures (.vsph) ne sont pas chiffrées. Ne les partagez qu’avec des personnes de confiance.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=fr">Politique de confidentialité</a>
+</div>
+<div lang="de" dir="ltr" hidden>
+<h2>Hilfe und Kontakt</h2>
+<p>Nennen Sie das Gerätemodell, die App-Version und die Schritte, die zum Problem geführt haben. Senden Sie keine Passwörter, Belege oder Notizbuchdateien.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>Wie sichere ich mein Notizbuch und stelle es wieder her?</dt>
+<dd>Wählen Sie unter „Mehr“ die Option „Notizbuch sichern“. Legen Sie ein Passwort fest und speichern Sie alle .vspx-Teile. Wählen Sie „Aus Datei wiederherstellen“, markieren Sie alle Teile und prüfen Sie die angezeigten Zahlen. Sichern Sie zuvor das aktuelle Notizbuch, da es ersetzt wird.</dd>
+<dt>Wie wechsle ich das Smartphone?</dt>
+<dd>Kopieren Sie alle Teile auf das neue Gerät und geben Sie dort das Passwort ein. Prüfen Sie Einträge und Fotos, bevor Sie das alte Gerät löschen. Vergessene Passwörter können wir nicht wiederherstellen.</dd>
+<dt>Wie erhalte ich wieder Zugriff auf die Vollversion?</dt>
+<dd>Verwenden Sie denselben Store und dasselbe Konto. Wählen Sie bei bestehender Internetverbindung „Mehr“ → „Vollversion“ → „Käufe wiederherstellen“. Die Sicherung enthält keine Käufe.</dd>
+<dt>Wie öffne ich eine Datei von einem Helfer?</dt>
+<dd>Wählen Sie „Mehr“ → „Helfer“ → „Einladung oder Einträge öffnen“. Prüfen Sie Absender und Inhalt. Einladungen (.vspi) und Einträge (.vsph) sind unverschlüsselt. Teilen Sie sie nur mit Personen, denen Sie vertrauen.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=de">Datenschutzerklärung</a>
+</div>
+<div lang="hi" dir="ltr" hidden>
+<h2>सहायता</h2>
+<p>अपने डिवाइस का मॉडल, ऐप का संस्करण और समस्या आने से पहले के चरण बताएँ। पासवर्ड, रसीदें या नोटबुक की फ़ाइलें न भेजें।</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>नोटबुक का बैकअप कैसे लें और उसे कैसे पुनर्स्थापित करें?</dt>
+<dd>“अधिक” में “नोटबुक का बैकअप लें” चुनें। पासवर्ड सेट करें और सभी .vspx भाग सहेजें। “फ़ाइल से डेटा पुनर्स्थापित करें” चुनें, सभी भाग चुनें और संख्याएँ जाँचें। पहले मौजूदा नोटबुक का बैकअप लें क्योंकि उसकी जगह बैकअप वाली नोटबुक आ जाएगी।</dd>
+<dt>नए फ़ोन पर नोटबुक कैसे खोलें?</dt>
+<dd>सभी भाग नए फ़ोन पर कॉपी करें और वहाँ पासवर्ड डालें। पुराने फ़ोन का डेटा मिटाने से पहले प्रविष्टियाँ और फ़ोटो जाँच लें। पासवर्ड भूलने पर हम उसे वापस नहीं पा सकते।</dd>
+<dt>पूर्ण संस्करण फिर से कैसे पाएँ?</dt>
+<dd>उसी स्टोर और खाते का उपयोग करें। इंटरनेट से जुड़कर “अधिक” → “पूर्ण संस्करण” → “खरीदारी पुनर्स्थापित करें” चुनें। नोटबुक के बैकअप में खरीदारी शामिल नहीं है।</dd>
+<dt>सहायक की फ़ाइल कैसे खोलें?</dt>
+<dd>“अधिक” → “सहायक” → “आमंत्रण या प्रविष्टियाँ खोलें” चुनें। भेजने वाले और सामग्री की जाँच करें। आमंत्रण (.vspi) और प्रविष्टियों (.vsph) की फ़ाइलें एन्क्रिप्ट नहीं होतीं। इन्हें केवल विश्वसनीय लोगों के साथ साझा करें।</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=hi">गोपनीयता नीति</a>
+</div>
+<div lang="id" dir="ltr" hidden>
+<h2>Bantuan</h2>
+<p>Sertakan model perangkat, versi aplikasi, dan langkah sebelum masalah terjadi. Jangan kirim kata sandi, tanda terima, atau file buku catatan.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>Bagaimana cara mencadangkan dan memulihkan buku catatan?</dt>
+<dd>Di Lainnya, pilih Cadangkan buku catatan. Buat kata sandi dan simpan semua bagian .vspx. Pilih Pulihkan dari berkas, pilih semua bagian, lalu periksa jumlahnya. Cadangkan buku saat ini terlebih dahulu karena isinya akan diganti.</dd>
+<dt>Bagaimana cara beralih ke ponsel baru?</dt>
+<dd>Salin semua bagian ke ponsel baru dan masukkan kata sandi di sana. Periksa catatan dan foto sebelum menghapus data ponsel lama. Kami tidak dapat memulihkan kata sandi yang terlupa.</dd>
+<dt>Bagaimana cara mendapatkan kembali versi lengkap?</dt>
+<dd>Gunakan toko dan akun yang sama. Saat terhubung ke internet, buka Lainnya → Versi lengkap → Pulihkan pembelian. Cadangan buku catatan tidak mencakup pembelian.</dd>
+<dt>Bagaimana cara membuka file dari asisten?</dt>
+<dd>Pilih Lainnya → Asisten → Buka undangan atau catatan. Periksa pengirim dan isinya. File undangan (.vspi) dan catatan (.vsph) tidak dienkripsi. Bagikan hanya kepada orang yang Anda percayai.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=id">Kebijakan privasi</a>
+</div>
+<div lang="it" dir="ltr" hidden>
+<h2>Assistenza</h2>
+<p>Indicare il modello del dispositivo, la versione dell’app e i passaggi che hanno portato al problema. Non inviare password, ricevute o file del registro.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>Come si crea e si ripristina un backup del registro?</dt>
+<dd>In Altro scegliere Backup del registro. Impostare una password e salvare tutte le parti .vspx. Per il ripristino, scegliere Ripristina da un file, selezionare tutte le parti e controllare i conteggi. Prima salvare il registro attuale, che verrà sostituito.</dd>
+<dt>Come si cambia telefono?</dt>
+<dd>Copiare tutte le parti sul nuovo telefono e inserire la password. Verificare le voci e le foto prima di cancellare i dati sul vecchio telefono. Non è possibile recuperare una password dimenticata.</dd>
+<dt>Come si riattiva la versione completa?</dt>
+<dd>Connettersi a Internet e usare lo stesso store e lo stesso account. Scegliere Altro → Versione completa → Ripristina acquisti. Il backup del registro non include gli acquisti.</dd>
+<dt>Come si apre un file di un collaboratore?</dt>
+<dd>Scegliere Altro → Collaboratori → Apri invito o voci. Verificare il mittente e il contenuto. Gli inviti (.vspi) e le voci (.vsph) non sono cifrati. Condividerli solo con persone fidate.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=it">Informativa sulla privacy</a>
+</div>
+<div lang="ja" dir="ltr" hidden>
+<h2>サポート</h2>
+<p>端末の機種、アプリのバージョン、問題が発生するまでの操作をお知らせください。パスワード、領収書、ノートのファイルは送らないでください。</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>ノートのバックアップと復元はどうすればよいですか？</dt>
+<dd>「その他」で「ノートをバックアップ」を選び、パスワードを設定して、分割された .vspx ファイルをすべて保存します。復元時は「ファイルから復元」で全ファイルを選び、件数を確認します。現在のノートは置き換わるため、先にバックアップしてください。</dd>
+<dt>機種変更時にノートを移すにはどうすればよいですか？</dt>
+<dd>すべてのファイルを新しい端末にコピーし、パスワードを入力してください。古い端末のデータを消す前に項目と写真を確認してください。忘れたパスワードは復元できません。</dd>
+<dt>完全版を再び使うにはどうすればよいですか？</dt>
+<dd>購入時と同じストアとアカウントを使います。インターネットに接続して「その他」→「完全版」→「購入を復元」を選んでください。ノートのバックアップに購入情報は含まれません。</dd>
+<dt>ヘルパーのファイルはどうやって開きますか？</dt>
+<dd>「その他」→「ヘルパー」→「招待または項目を開く」を選び、送信者と内容を確認してください。招待（.vspi）と項目（.vsph）は暗号化されていません。信頼できる相手とのみ共有してください。</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=ja">プライバシーポリシー</a>
+</div>
+<div lang="ko" dir="ltr" hidden>
+<h2>고객 지원</h2>
+<p>기기 모델, 앱 버전, 문제가 발생하기 전의 작업 순서를 알려 주세요. 비밀번호, 영수증, 기록장 파일은 보내지 마세요.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>기록장을 백업하고 복구하려면 어떻게 하나요?</dt>
+<dd>더보기에서 기록장 백업을 선택하고 비밀번호를 설정한 뒤 .vspx 파일을 모두 저장하세요. 복구할 때는 파일에서 복구를 누르고 모든 파일을 선택한 뒤 항목 수를 확인하세요. 현재 기록장이 교체되므로 먼저 백업해 주세요.</dd>
+<dt>새 휴대전화로 어떻게 옮기나요?</dt>
+<dd>모든 파일을 새 휴대전화에 복사하고 비밀번호를 입력하세요. 이전 기기의 데이터를 지우기 전에 항목과 사진을 확인하세요. 잊어버린 비밀번호는 복구할 수 없습니다.</dd>
+<dt>정식 버전을 다시 사용하려면 어떻게 하나요?</dt>
+<dd>구매할 때와 같은 스토어와 계정을 사용하세요. 인터넷에 연결한 뒤 더보기 → 정식 버전 → 구매 복원을 선택하세요. 기록장 백업에는 구매 내역이 포함되지 않습니다.</dd>
+<dt>도우미 파일은 어떻게 여나요?</dt>
+<dd>더보기 → 도우미 → 초대장 또는 항목 열기를 선택하고 보낸 사람과 내용을 확인하세요. 초대장(.vspi)과 항목(.vsph)은 암호화되지 않습니다. 신뢰하는 사람에게만 공유하세요.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=ko">개인정보 처리방침</a>
+</div>
+<div lang="pt-BR" dir="ltr" hidden>
+<h2>Suporte</h2>
+<p>Informe o modelo do aparelho, a versão do aplicativo e o que fez antes do problema. Não envie senhas, recibos ou arquivos do caderno.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>Como fazer e restaurar um backup?</dt>
+<dd>Em Mais, escolha Fazer backup do caderno. Defina uma senha e salve todas as partes .vspx. Para restaurar, escolha Restaurar de um arquivo, selecione todas as partes e confira as quantidades. Faça antes um backup do caderno atual, pois ele será substituído.</dd>
+<dt>Como mudar de celular?</dt>
+<dd>Copie todas as partes para o novo celular e digite a senha nele. Confira os lançamentos e as fotos antes de apagar os dados do aparelho antigo. Não podemos recuperar uma senha esquecida.</dd>
+<dt>Como voltar a usar a versão completa?</dt>
+<dd>Use a mesma loja e a mesma conta da compra. Com acesso à internet, abra Mais → Versão completa → Restaurar compras. O backup do caderno não inclui compras.</dd>
+<dt>Como abrir um arquivo de um auxiliar?</dt>
+<dd>Escolha Mais → Auxiliares → Abrir convite ou lançamentos. Confira o remetente e o conteúdo. Convites (.vspi) e lançamentos (.vsph) não são criptografados. Compartilhe apenas com pessoas de confiança.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=pt-BR">Política de privacidade</a>
+</div>
+<div lang="ru" dir="ltr" hidden>
+<h2>Поддержка</h2>
+<p>Укажите модель устройства, версию приложения и действия, после которых возникла проблема. Не отправляйте пароли, чеки и файлы тетради.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>Как сохранить и восстановить тетрадь?</dt>
+<dd>В разделе «Ещё» выберите «Создать резервную копию». Задайте пароль и сохраните все части .vspx. Для восстановления выберите «Восстановить из файла», укажите все части и сверьте количество записей и фото. Сначала сохраните текущую тетрадь, так как она будет заменена.</dd>
+<dt>Как перенести тетрадь на новый телефон?</dt>
+<dd>Скопируйте все части на новый телефон и введите пароль. Проверьте записи и фото, прежде чем стирать данные на старом устройстве. Восстановить забытый пароль невозможно.</dd>
+<dt>Как вернуть полную версию?</dt>
+<dd>Используйте тот же магазин и аккаунт, что и при покупке. Подключитесь к интернету и выберите «Ещё» → «Полная версия» → «Восстановить покупки». Резервная копия тетради не содержит сведений о покупках.</dd>
+<dt>Как открыть файл помощника?</dt>
+<dd>Выберите «Ещё» → «Помощники» → «Открыть приглашение или записи». Проверьте отправителя и содержимое. Приглашения (.vspi) и записи (.vsph) не зашифрованы. Делитесь ими только с теми, кому доверяете.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=ru">Политика конфиденциальности</a>
+</div>
+<div lang="es" dir="ltr" hidden>
+<h2>Asistencia</h2>
+<p>Indique el modelo del dispositivo, la versión de la aplicación y los pasos previos al problema. No envíe contraseñas, recibos ni archivos del cuaderno.</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>¿Cómo se guarda y recupera una copia del cuaderno?</dt>
+<dd>En Más, seleccione Hacer copia de seguridad del cuaderno. Elija una contraseña y guarde todas las partes .vspx. Para restaurar, elija Restaurar desde un archivo, seleccione todas las partes y compruebe las cantidades. Guarde antes el cuaderno actual, ya que se reemplazará.</dd>
+<dt>¿Cómo se cambia de teléfono?</dt>
+<dd>Copie todas las partes al nuevo teléfono e introduzca allí la contraseña. Revise las entradas y las fotos antes de borrar los datos del teléfono anterior. No podemos recuperar una contraseña olvidada.</dd>
+<dt>¿Cómo se recupera la versión completa?</dt>
+<dd>Use la misma tienda y la misma cuenta de la compra. Conéctese a internet y seleccione Más → Versión completa → Restaurar compras. La copia del cuaderno no incluye las compras.</dd>
+<dt>¿Cómo se abre un archivo de un colaborador?</dt>
+<dd>Elija Más → Colaboradores → Abrir invitación o entradas. Revise el remitente y el contenido. Las invitaciones (.vspi) y las entradas (.vsph) no están cifradas. Compártalas solo con personas de confianza.</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=es">Política de privacidad</a>
+</div>
+<div lang="th" dir="ltr" hidden>
+<h2>ความช่วยเหลือ</h2>
+<p>โปรดแจ้งรุ่นอุปกรณ์ รุ่นของแอป และขั้นตอนก่อนเกิดปัญหา โดยไม่ส่งรหัสผ่าน รูปใบเสร็จ หรือไฟล์สมุด</p>
+<a dir="ltr" href="mailto:aivisibilityrights@gmail.com">aivisibilityrights@gmail.com</a>
+<dl>
+<dt>จะสำรองข้อมูลและกู้คืนสมุดได้อย่างไร</dt>
+<dd>ในเมนู “อื่นๆ” เลือก “สำรองข้อมูล” ตั้งรหัสผ่านและเก็บไฟล์ .vspx ให้ครบทุกส่วน เมื่อต้องการกู้คืน ให้เลือก “กู้คืนจากไฟล์” เลือกทุกส่วนแล้วตรวจสอบจำนวนกลุ่ม รายการ และรูป โปรดสำรองสมุดปัจจุบันไว้ก่อน เพราะการกู้คืนจะแทนที่สมุดเล่มนี้</dd>
+<dt>จะย้ายสมุดไปยังเครื่องใหม่ได้อย่างไร</dt>
+<dd>คัดลอกไฟล์ให้ครบทุกส่วนไปยังเครื่องใหม่ แล้วระบุรหัสผ่านขณะกู้คืน ตรวจสอบรายการและรูปให้ครบก่อนลบข้อมูลในเครื่องเดิม หากลืมรหัสผ่าน ทีมงานไม่สามารถกู้รหัสผ่านให้คุณได้</dd>
+<dt>จะกลับมาใช้ฉบับเต็มได้อย่างไร</dt>
+<dd>เชื่อมต่ออินเทอร์เน็ต ใช้ร้านค้าและบัญชีเดิมที่ใช้ซื้อ เลือก “อื่นๆ” → “ฉบับเต็ม” → “กู้คืนการซื้อ” ไฟล์สำรองสมุดไม่มีข้อมูลสิทธิ์การซื้อ</dd>
+<dt>จะเปิดไฟล์จากผู้ช่วยได้อย่างไร</dt>
+<dd>เลือก “อื่นๆ” → “คนช่วยจด” → “เปิดคำเชิญหรือไฟล์จากผู้ช่วย” ตรวจสอบผู้ส่งและเนื้อหาก่อนนำเข้า ไฟล์คำเชิญ (.vspi) และไฟล์รายการ (.vsph) ไม่ได้เข้ารหัส โปรดส่งให้ผู้ที่ไว้วางใจเท่านั้น</dd>
+</dl>
+<a href="./verspend-privacy.html?lang=th">นโยบายความเป็นส่วนตัว</a>
+</div>
+</section>
+<footer><span>© 2026 AI Visibility Rights</span></footer>
+<script>
+const menu = document.getElementById('language');
+const pages = Array.from(document.querySelectorAll('main'));
+const guides = document.querySelectorAll('#support > div');
+function showLanguage(code) {
+  const selected = pages.find(p => p.lang === code) || pages.find(p => p.lang.split('-')[0] === code.split('-')[0]) || pages[0];
+  document.documentElement.lang = selected.lang;
+  document.documentElement.dir = selected.dir;
+  menu.value = selected.lang;
+  menu.setAttribute('aria-label', menu.selectedOptions[0].dataset.label);
+  guides.forEach(guide => {
+    guide.hidden = guide.lang !== selected.lang;
+    if (!guide.hidden) document.getElementById('support-link').textContent = guide.querySelector('h2').textContent;
+  });
+  pages.forEach(p => p.hidden = p !== selected);
+}
+menu.addEventListener('change', () => showLanguage(menu.value));
+showLanguage(new URLSearchParams(location.search).get('lang') || navigator.language || 'en');
+</script>
+</body></html>
